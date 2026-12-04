@@ -2,7 +2,7 @@
 ## Date:
 
 ## AIM
-To develop a Django application to store and retrieve data from a Car Inventory Database using Object Relational Mapping(ORM).
+To develop a Django application to store and retrieve data from a Course registration Database using Object Relational Mapping(ORM).
 
 ## DESIGN STEPS
 
@@ -33,4 +33,4 @@ Execute Django admin and create details for 10 books
 
 
 ## RESULT
-Thus the program for creating car inventory database database using ORM hass been executed successfully
+Thus the program for creating  Course registration database database using ORM has been executed successfully
